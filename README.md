@@ -20,6 +20,17 @@ The work here is a mix of systems engineering, local-first automation, IoT and n
 - **[endpoint-hygiene-ps](https://github.com/satoshinsr/endpoint-hygiene-ps)** is five report-only PowerShell scripts for Windows. They cover local admins, firewall profiles, listening ports and unused user profiles, plus a snapshot of all four.
 - **[win-net-diag](https://github.com/satoshinsr/win-net-diag)** is five read-only PowerShell scripts for Windows network faults. They cover adapters, DNS, routes and TCP reachability, plus a bundle of all four.
 
+### Kubernetes Labs & Security
+
+- **[k8s-lab-baseline](https://github.com/satoshinsr/k8s-lab-baseline)** sets up a local teaching cluster with quotas, default limits, default-deny network policies and limited service accounts, then checks that the running cluster matches the files. Python.
+- **[k8s-mqtt-telemetry-ops](https://github.com/satoshinsr/k8s-mqtt-telemetry-ops)** is a small MQTT system for practising Kubernetes operations: a publisher, a Mosquitto broker and a collector, with scripts to build, deploy, test and remove it. Python.
+- **[k8s-net-diag-jobs](https://github.com/satoshinsr/k8s-net-diag-jobs)** checks DNS, TCP and HTTP connections and certificate expiry from inside a cluster, as a one-off Job or every 15 minutes. Python.
+- **[k8s-assessment-runner](https://github.com/satoshinsr/k8s-assessment-runner)** validates a folder of rubrics and subnetting drills in a Kubernetes Job that exists only for that batch and has no network access. Python.
+- **[k8s-net-flow-watch](https://github.com/satoshinsr/k8s-net-flow-watch)** runs every 10 minutes to compare Services with a recorded baseline and test which connections the egress policy allows or blocks. It tests from its own pod and doesn't capture packets. Python.
+- **[k8s-image-vuln-gate](https://github.com/satoshinsr/k8s-image-vuln-gate)** checks manifests, image references and package lists against a policy before a release, and deploys only if they pass. You supply the advisory file or Trivy results. Python.
+- **[k8s-rbac-auditor](https://github.com/satoshinsr/k8s-rbac-auditor)** finds permissions that are wider than they need to be, and pods that carry a service account token for no reason. It reads manifests or a running cluster and changes nothing. Python.
+- **[k8s-secret-hygiene-scan](https://github.com/satoshinsr/k8s-secret-hygiene-scan)** finds credentials in the wrong place, such as passwords in ConfigMaps or tokens on a command line. It gives the place and the reason, and never prints the value. Python.
+
 ### Education & Assessment Engineering
 
 - **[evidence-review-pipeline](https://github.com/satoshinsr/evidence-review-pipeline)** checks coursework against a rubric, confirms that quotes are really in the files, and leaves the decision to a person. The sample learners are made up. Python.
