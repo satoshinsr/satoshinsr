@@ -8,16 +8,16 @@ The work here is a mix of systems engineering, local-first automation, IoT and n
 
 ## Projects
 
-### Teaching and explaining
+### Systems & Automation Tooling
 
-- **[video-remotion](https://github.com/satoshinsr/video-remotion)** makes narrated vertical videos from a JSON script. The diagrams move when the word is spoken. Remotion, Kokoro, faster-whisper.
-- **[iot-networking-labs](https://github.com/satoshinsr/iot-networking-labs)** has the labs I teach with. In one set, learners trigger security events on a Raspberry Pi and see the result on an ESP8266 screen. In the other, they build a branch office network in Packet Tracer.
+- **[clip-finder](https://github.com/satoshinsr/clip-finder)** is a local FastAPI dashboard for downloading long videos, finding the moments worth keeping and exporting them as short clips. Claude Code picks the clips, guided by a playbook. Python, FFmpeg, Remotion.
+- **[pdf-to-word](https://github.com/satoshinsr/pdf-to-word)** converts PDFs and scans to editable Word files in batches, from the command line or a small window. It still works where Windows policy blocks the usual library. Python, Tesseract.
+- **[video-remotion](https://github.com/satoshinsr/video-remotion)** makes short narrated explainers from a JSON script, with diagrams that move when the word is spoken. TypeScript, Remotion, Python.
 
-### Local-first automation
+### IoT, Networking & EdTech
 
-- **[clip-finder](https://github.com/satoshinsr/clip-finder)** finds the loud moments, scene cuts and speech in a long video, then renders the clips you keep. Transcription and rendering are local. Claude Code helps choose the clips. Python, FFmpeg, Remotion.
-- **[pdf-to-word](https://github.com/satoshinsr/pdf-to-word)** turns PDFs and scans into Word files you can edit, even on Windows PCs where policy blocks the usual library. Python, Tesseract.
-- **[evidence-review-pipeline](https://github.com/satoshinsr/evidence-review-pipeline)** checks submitted work against a rubric, confirms that quotes are really in the files, and leaves the decision to a person. The sample learners are made up. Python.
+- **[iot-networking-labs](https://github.com/satoshinsr/iot-networking-labs)** has the labs I teach with: ESP8266 screens driven over MQTT from a Raspberry Pi, and a branch office network built in Packet Tracer.
+- **[evidence-review-pipeline](https://github.com/satoshinsr/evidence-review-pipeline)** checks coursework against a rubric, confirms that quotes are really in the files, and leaves the decision to a person. The sample learners are made up. Python.
 
 ## How I write these up
 
